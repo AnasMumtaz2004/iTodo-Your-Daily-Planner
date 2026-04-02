@@ -1,0 +1,10 @@
+@import "tailwindcss";
+
+
+body {
+  min-height: 100vh;
+  background:
+    radial-gradient(ellipse at 20% 20%, rgba(148, 163, 184, 0.25) 0%, transparent 55%),
+    radial-gradient(ellipse at 80% 80%, rgba(100, 116, 139, 0.15) 0%, transparent 55%),
+    #eef2f7;
+}
